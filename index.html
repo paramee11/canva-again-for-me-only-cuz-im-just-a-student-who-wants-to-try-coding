@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Started Button</title>
+    <!-- Importing Open Sauce One font -->
+    <link href="https://fonts.cdnfonts.com/css/open-sauce-one" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: transparent;
+            /* Transparent background for better embedding */
+            overflow: hidden;
+            /* Prevent scrollbars if embedded in tight spaces */
+        }
+
+        .get-started-btn {
+            background-color: #960c13;
+            color: #ffffff;
+            font-family: 'Open Sauce One', sans-serif;
+            font-size: 20px;
+            font-weight: 600;
+            /* Adding some weight for readability */
+            border: none;
+            padding: 16px 32px;
+            /* Generous padding for a modern look */
+            cursor: pointer;
+            border-radius: 8px;
+            /* Smooth rounded corners */
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+            /* Smooth transition */
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            /* Subtle initial shadow */
+            text-transform: none;
+            /* Keep original casing or uppercase if preferred, user said "Get started" */
+            letter-spacing: 0.5px;
+        }
+
+        /* Mouse over FX */
+        .get-started-btn:hover {
+            background-color: #b9121b;
+            /* Slightly lighter/brighter red */
+            transform: translateY(-4px);
+            /* Lift button up */
+            box-shadow: 0 10px 20px rgba(150, 12, 19, 0.3);
+            /* Colored shadow for glow effect */
+        }
+
+        /* Active/Click FX */
+        .get-started-btn:active {
+            transform: translateY(-1px);
+            box-shadow: 0 5px 10px rgba(150, 12, 19, 0.2);
+            background-color: #850b11;
+            /* Slightly darker red */
+        }
+
+        /* Focus state for accessibility */
+        .get-started-btn:focus {
+            outline: 3px solid rgba(150, 12, 19, 0.4);
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+
+<body>
+    <button class="get-started-btn">Get started</button>
+</body>
+
+</html>
